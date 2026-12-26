@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Animated home retrofit energy flow</title>
+<desc id="desc">Illustrative animated diagram showing solar generation supplying the home and battery, a heat pump supplying heat, and grid import and export. Not to scale.</desc>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dff3fb"/><stop offset="1" stop-color="#fff7e6"/></linearGradient>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="context-stroke"/></marker>
+<style>
+.label{font:700 30px Arial,sans-serif;fill:#17324a}.small{font:24px Arial,sans-serif;fill:#35566e}.flow{fill:none;stroke-width:9;stroke-linecap:round;stroke-dasharray:18 16;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-68}}
+@media (prefers-reduced-motion: reduce){.flow{animation:none}circle{animation:none!important}}
+</style>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1400" cy="125" r="68" fill="#f6c453"/><text x="1360" y="225" class="label">Sun</text>
+<rect y="720" width="1600" height="180" fill="#79a86b"/>
+<!-- House -->
+<rect x="520" y="390" width="560" height="330" fill="#b56545"/>
+<polygon points="480,400 800,190 1120,400" fill="#4a4a52"/>
+<polygon points="625,330 975,330 885,245 715,245" fill="#123f67" stroke="#9fd3ff" stroke-width="5"/>
+<path d="M715 245L800 330M800 245V330M885 245L800 330" stroke="#9fd3ff" stroke-width="4"/>
+<g fill="#dff3fb" stroke="white" stroke-width="7"><rect x="575" y="455" width="130" height="105"/><rect x="760" y="455" width="130" height="105"/><rect x="575" y="600" width="175" height="95"/></g>
+<rect x="925" y="575" width="90" height="145" fill="#24425c"/>
+<text x="705" y="180" class="label">Solar PV</text><text x="730" y="770" class="label">Home</text>
+<!-- Heat pump and battery -->
+<rect x="285" y="585" width="155" height="115" rx="14" fill="#e5e9ed" stroke="#8a97a3" stroke-width="5"/>
+<circle cx="362" cy="642" r="39" fill="none" stroke="#5b6b78" stroke-width="8"/><path d="M362 607v70M327 642h70M337 617l50 50M387 617l-50 50" stroke="#5b6b78" stroke-width="5"/>
+<text x="255" y="560" class="label">Heat pump</text>
+<rect x="1160" y="540" width="92" height="180" rx="12" fill="#263746"/><rect x="1179" y="565" width="54" height="20" fill="#53c7a5"/>
+<text x="1125" y="515" class="label">Battery</text>
+<!-- Grid -->
+<path d="M1450 720V430M1395 500h110M1410 430l40 80 40-80" stroke="#5b6b78" stroke-width="9" fill="none"/>
+<text x="1405" y="775" class="label">Grid</text>
+<!-- Flows -->
+<path id="sunflow" class="flow" stroke="#e9a13b" d="M1340 165C1130 215 970 250 850 285"/>
+<path id="homeflow" class="flow" stroke="#2e86ab" d="M850 330C850 430 820 500 800 575"/>
+<path id="batteryflow" class="flow" stroke="#2e86ab" d="M980 330C1080 390 1140 450 1185 535"/>
+<path id="heatflow" class="flow" stroke="#e4572e" d="M445 642H515"/>
+<path id="gridflow" class="flow" stroke="#7c5cbf" d="M1255 630C1330 630 1380 620 1435 600"/>
+<circle r="13" fill="#e9a13b"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#sunflow"/></animateMotion></circle>
+<circle r="12" fill="#2e86ab"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#homeflow"/></animateMotion></circle>
+<circle r="12" fill="#2e86ab"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#batteryflow"/></animateMotion></circle>
+<circle r="12" fill="#e4572e"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#heatflow"/></animateMotion></circle>
+<circle r="12" fill="#7c5cbf"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#gridflow"/></animateMotion></circle>
+<text x="70" y="95" class="label" font-size="46">Retrofit energy flows</text>
+<text x="70" y="140" class="small">Solar → home / battery · heat pump → heat · grid import/export</text>
+<text x="70" y="850" class="small">Illustrative animation — flow speed and width are not to scale.</text>
+</svg>

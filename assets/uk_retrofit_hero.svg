@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f2"/><stop offset="1" stop-color="#fff2d9"/></linearGradient>
+<linearGradient id="brick" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b56545"/><stop offset="1" stop-color="#8f4630"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/><circle cx="1390" cy="130" r="72" fill="#f6c453"/>
+<rect y="690" width="1600" height="210" fill="#79a86b"/><rect y="800" width="1600" height="100" fill="#6b7280"/>
+<rect x="430" y="360" width="740" height="360" fill="url(#brick)"/>
+<polygon points="390,370 800,150 1210,370" fill="#4a4a52"/>
+<polygon points="560,300 1040,300 920,205 680,205" fill="#123f67" stroke="#9fd3ff" stroke-width="5"/>
+<path d="M680 205 L800 300 M800 205 L800 300 M920 205 L800 300" stroke="#9fd3ff" stroke-width="4"/>
+<g fill="#dff3fb" stroke="white" stroke-width="8"><rect x="500" y="430" width="150" height="120"/><rect x="720" y="430" width="150" height="120"/><rect x="500" y="590" width="200" height="105"/></g>
+<rect x="940" y="560" width="105" height="160" fill="#24425c"/><circle cx="1025" cy="645" r="7" fill="#f6c453"/>
+<rect x="250" y="585" width="150" height="110" rx="14" fill="#e5e9ed" stroke="#8a97a3" stroke-width="5"/>
+<circle cx="325" cy="640" r="38" fill="none" stroke="#5b6b78" stroke-width="8"/><path d="M325 605v70M290 640h70M300 615l50 50M350 615l-50 50" stroke="#5b6b78" stroke-width="5"/>
+<rect x="1210" y="540" width="85" height="180" rx="10" fill="#263746"/><rect x="1228" y="565" width="49" height="18" fill="#53c7a5"/>
+<path d="M1320 190 C1120 250 960 270 850 285" fill="none" stroke="#e9a13b" stroke-width="10" marker-end="url(#arrow)"/>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto"><path d="M0 0L10 4L0 8z" fill="#e9a13b"/></marker></defs>
+<g font-family="Arial, sans-serif" fill="#17324a"><text x="70" y="105" font-size="58" font-weight="700">UK Heat Pump &amp; Solar</text><text x="70" y="170" font-size="58" font-weight="700">Retrofit Simulator</text>
+<text x="72" y="225" font-size="30">Fabric · heat pump · solar PV · battery · honest economics</text></g>
+<g font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#17324a"><text x="690" y="190">Solar PV</text><text x="235" y="565">Heat pump</text><text x="1185" y="520">Battery</text></g>
+</svg>

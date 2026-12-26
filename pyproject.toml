@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uk-heat-pump-solar-retrofit-simulator"
+version = "0.1.0"
+description = "Monthly UK heat-pump, fabric, solar PV and battery retrofit screening simulator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Atigbi Egbaseimokumor"}]
+dependencies = ["streamlit>=1.37", "plotly>=5.22", "pandas>=2.2", "openpyxl>=3.1", "reportlab>=4.2", "Pillow>=10.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
