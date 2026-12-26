@@ -8,6 +8,14 @@ Built by **Atigbi Egbaseimokumor — Marine & Renewable Energy Engineer** as a p
 
 *The repository uses this SVG so the visual renders after a text-based GitHub upload. The local dashboard prefers the photorealistic HD JPG in `assets/uk_retrofit_hero.jpg` when present. Both are illustrative renders, not photographs of a real installation.*
 
+
+
+**▶ Watch the narrated HD project presentation — professional audio explains the engineering work, methods and headline results.**
+
+https://github.com/user-attachments/assets/392da73d-87f9-44b1-adc9-15dded343da8
+
+
+
 > **Important:** This is a first-pass screening model. It is **not** an RdSAP/SBEM assessment, MCS heat-pump design, structural/electrical survey, quotation, or guarantee of savings or grant eligibility.
 
 ## What it compares
